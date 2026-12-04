@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Irinov Bookkeeping | London</title>
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1f2a37;
+      --muted: #5b6675;
+      --green: #1d6b52;
+      --paper: #f7f5f0;
+      --line: #e3ded4;
+      /* n8n chat colours */
+      --chat--color-primary: #1d6b52;
+      --chat--color-primary-shade-50: #175a45;
+      --chat--color-secondary: #1d6b52;
+      --chat--toggle--background: #1d6b52;
+      --chat--toggle--hover--background: #175a45;
+      --chat--header--background: #1d6b52;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      border-bottom: 1px solid var(--line);
+    }
+    .logo { font-size: 22px; font-weight: bold; }
+    .logo span { color: var(--green); }
+    nav a {
+      margin-left: 24px;
+      color: var(--muted);
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+    }
+    .hero { padding: 80px 8% 60px; max-width: 900px; }
+    .hero h1 { font-size: 42px; line-height: 1.2; margin: 0 0 16px; }
+    .hero p { font-size: 18px; color: var(--muted); margin: 0 0 28px; }
+    .btn {
+      display: inline-block;
+      background: var(--green);
+      color: white;
+      padding: 12px 22px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+    }
+    section { padding: 40px 8%; }
+    h2 { font-size: 26px; margin: 0 0 20px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 20px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); font-family: Arial, sans-serif; font-size: 14px; }
+    .price { color: var(--green); font-weight: bold; margin-top: 10px !important; }
+    footer {
+      margin-top: 40px;
+      padding: 24px 8%;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Irinov <span>Bookkeeping</span></div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#start">How to start</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Bookkeeping for small UK businesses</h1>
+    <p>Monthly bookkeeping, VAT returns and payroll for sole traders, shops, cafes and small limited companies. Fully online, fixed monthly price.</p>
+    <a class="btn" href="#contact">Book a free 20-minute call</a>
+  </div>
+
+  <section id="services">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Monthly bookkeeping</h3>
+        <p>Sales, expenses and bank transactions recorded every month.</p>
+        <p class="price">from £90 / month</p>
+      </div>
+      <div class="card">
+        <h3>VAT returns</h3>
+        <p>Prepared and submitted to HMRC with MTD software.</p>
+        <p class="price">£75 / quarter</p>
+      </div>
+      <div class="card">
+        <h3>Payroll</h3>
+        <p>Payslips and RTI submissions for up to 20 employees.</p>
+        <p class="price">from £30 / month</p>
+      </div>
+      <div class="card">
+        <h3>Year-end accounts</h3>
+        <p>Annual accounts filed with Companies House.</p>
+        <p class="price">from £450</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="start">
+    <h2>How to start</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Free call</h3><p>Tell us about your business in 20 minutes.</p></div>
+      <div class="card"><h3>2. Fixed quote</h3><p>We send you one clear monthly price.</p></div>
+      <div class="card"><h3>3. Sign online</h3><p>Sign our engagement letter online.</p></div>
+      <div class="card"><h3>4. Set up</h3><p>Most clients are ready in 5 working days.</p></div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    hello@irinovbookkeeping.co.uk · 020 7946 0321 · Mon–Fri 9:00–17:30<br>
+    Demo website for a portfolio project. Irinov Bookkeeping is a fictional company.
+  </footer>
+
+  <script type="module">
+    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+    createChat({
+      // Paste your n8n Chat URL here:
+      webhookUrl: 'http://localhost:5678/webhook/7b77a496-9a6d-43db-bea6-567265b17a6f/chat',
+      mode: 'window',
+      showWelcomeScreen: false,
+      initialMessages: [
+        'Hi! 👋',
+        'I can answer questions about our services, prices and how to start.'
+      ],
+      i18n: {
+        en: {
+          title: 'Irinov Bookkeeping',
+          subtitle: 'Ask us anything about bookkeeping.',
+          footer: '',
+          getStarted: 'New conversation',
+          inputPlaceholder: 'Type your question...'
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
