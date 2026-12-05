@@ -185,3 +185,9 @@ ai-chatbot-rag/
 ```
 
 *Irinov Bookkeeping is a fictional company created for this project.*
+
+---
+
+## Author
+
+**Maxim Irinov**
